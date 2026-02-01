@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "أكاديمية خان - Khan Academy",
+    "description": "منصة تعليمية مجانية تقدم دروساً في الرياضيات والعلوم والبرمجة وغيرها بجودة عالية",
+    "category": "تعليم عام",
+    "link": "https://ar.khanacademy.org/"
+  },
+  {
+    "id": 2,
+    "title": "كورسيرا - Coursera",
+    "description": "منصة تعليمية توفر دورات من جامعات عالمية مرموقة في مختلف التخصصات",
+    "category": "دورات أونلاين",
+    "link": "https://www.coursera.org/"
+  },
+  {
+    "id": 3,
+    "title": "إدراك",
+    "description": "منصة عربية للتعليم المفتوح تقدم دورات مجانية باللغة العربية في مختلف المجالات",
+    "category": "دورات أونلاين",
+    "link": "https://www.edraak.org/"
+  },
+  {
+    "id": 4,
+    "title": "رواق",
+    "description": "منصة تعليمية عربية تقدم مواد دراسية أكاديمية مجانية باللغة العربية",
+    "category": "دورات أونلاين",
+    "link": "https://www.rwaq.org/"
+  },
+  {
+    "id": 5,
+    "title": "يوديمي - Udemy",
+    "description": "منصة تحتوي على آلاف الدورات التعليمية في البرمجة والتصميم والأعمال وغيرها",
+    "category": "دورات أونلاين",
+    "link": "https://www.udemy.com/"
+  },
+  {
+    "id": 6,
+    "title": "مكتبة نور",
+    "description": "أكبر مكتبة إلكترونية عربية توفر كتباً ومراجع في مختلف المجالات",
+    "category": "كتب ومراجع",
+    "link": "https://www.noor-book.com/"
+  },
+  {
+    "id": 7,
+    "title": "Google Scholar",
+    "description": "محرك بحث أكاديمي للعثور على الأبحاث والدراسات العلمية المحكمة",
+    "category": "أبحاث علمية",
+    "link": "https://scholar.google.com/"
+  },
+  {
+    "id": 8,
+    "title": "TED-Ed",
+    "description": "فيديوهات تعليمية قصيرة ومبتكرة في مختلف المواضيع العلمية والثقافية",
+    "category": "فيديوهات تعليمية",
+    "link": "https://ed.ted.com/"
+  },
+  {
+    "id": 9,
+    "title": "موقع الباحث العلمي",
+    "description": "بوابة للبحث في المحتوى العلمي العربي والأبحاث الأكاديمية",
+    "category": "أبحاث علمية",
+    "link": "https://search.mandumah.com/"
+  },
+  {
+    "id": 10,
+    "title": "Quizlet",
+    "description": "أداة رائعة لإنشاء البطاقات التعليمية والاختبارات لمراجعة المواد الدراسية",
+    "category": "أدوات دراسية",
+    "link": "https://quizlet.com/"
+  },
+  {
+    "id": 11,
+    "title": "Duolingo",
+    "description": "تطبيق مجاني لتعلم اللغات بطريقة ممتعة وتفاعلية",
+    "category": "تعلم اللغات",
+    "link": "https://www.duolingo.com/"
+  },
+  {
+    "id": 12,
+    "title": "Wolfram Alpha",
+    "description": "محرك حسابي قوي لحل المسائل الرياضية والعلمية المعقدة",
+    "category": "أدوات دراسية",
+    "link": "https://www.wolframalpha.com/"
+  },
+  {
+    "id": 13,
+    "title": "منصة معارف",
+    "description": "منصة عربية تقدم دورات مجانية في مختلف المجالات التعليمية والمهنية",
+    "category": "دورات أونلاين",
+    "link": "https://www.ma3arif.com/"
+  },
+  {
+    "id": 14,
+    "title": "YouTube EDU",
+    "description": "قنوات تعليمية متخصصة على يوتيوب في مختلف المجالات الأكاديمية",
+    "category": "فيديوهات تعليمية",
+    "link": "https://www.youtube.com/education"
+  },
+  {
+    "id": 15,
+    "title": "مكتبة جرير الإلكترونية",
+    "description": "متجر إلكتروني يوفر كتباً تعليمية وأكاديمية في مختلف التخصصات",
+    "category": "كتب ومراجع",
+    "link": "https://www.jarir.com/"
+  }
+]

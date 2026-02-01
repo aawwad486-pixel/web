@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudyBuddy - تطبيق ويب لتنظيم المهام الدراسية وتتبع العادات والوصول للموارد التعليمية">
+    <meta name="keywords" content="دراسة, مهام, عادات, تنظيم, طلاب, تعليم">
+    <meta name="author" content="StudyBuddy Team">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon-atoms.png" type="image/png">
+    <title>StudyBuddy - رفيقك الدراسي</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <a href="#dashboard" class="app-logo">
+                    <span class="logo-icon">📚</span>
+                    <span>StudyBuddy</span>
+                </a>
+
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    ☰
+                </button>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#dashboard" class="nav-link active" data-section="dashboard">
+                            <span>📊</span> لوحة التحكم
+                        </a></li>
+                        <li><a href="#tasks" class="nav-link" data-section="tasks">
+                            <span>✅</span> المهام
+                        </a></li>
+                        <li><a href="#habits" class="nav-link" data-section="habits">
+                            <span>🎯</span> العادات
+                        </a></li>
+                        <li><a href="#resources" class="nav-link" data-section="resources">
+                            <span>📖</span> الموارد
+                        </a></li>
+                        <li><a href="#settings" class="nav-link" data-section="settings">
+                            <span>⚙️</span> الإعدادات
+                        </a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Dashboard Section -->
+            <section id="dashboard-section" class="app-section active">
+                <div id="dashboard-content"></div>
+            </section>
+
+            <!-- Tasks Section -->
+            <section id="tasks-section" class="app-section">
+                <div id="tasks-content"></div>
+            </section>
+
+            <!-- Habits Section -->
+            <section id="habits-section" class="app-section">
+                <div id="habits-content"></div>
+            </section>
+
+            <!-- Resources Section -->
+            <section id="resources-section" class="app-section">
+                <div id="resources-content"></div>
+            </section>
+
+            <!-- Settings Section -->
+            <section id="settings-section" class="app-section">
+                <div id="settings-content"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>&copy; 2026 StudyBuddy. جميع الحقوق محفوظة. | مشروع برمجة الويب - Front End</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/storage.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/tasks.js"></script>
+    <script src="js/habits.js"></script>
+    <script src="js/resources.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
